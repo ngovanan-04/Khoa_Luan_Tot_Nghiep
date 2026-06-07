@@ -25,7 +25,7 @@
 *   **Bộ dữ liệu:** FACap (*A Large-scale Fashion Dataset for Fine-grained Composed Image Retrieval*). Văn bản mô tả gốc tiếng Anh đã được chuyển ngữ sang tiếng Việt.
 *   **Quy mô:** 185.136 mẫu dữ liệu thuộc 5 danh mục cốt lõi (Váy liền, Chân váy, Áo thun/Áo kiểu, Quần, Áo khoác).
 *   **Cấu trúc đánh giá:** Tập kiểm thử (Test set) gồm 5.000 mẫu dưới dạng bộ ba: `Ảnh gốc` + `Văn bản chỉnh sửa` -> `Ảnh mục tiêu`.
-*   🔗 **Link tải Dataset:** [Tải bộ dữ liệu tại đây](chèn_link_dataset_vào_đây)
+*   🔗 **Link tải Dataset:** [Tải bộ dữ liệu tại đây](https://drive.google.com/drive/folders/1yDuY6fIUXcAz-h2Pbc3DxQuVgcXCFg7z?usp=sharing)
 
 ---
 
@@ -33,7 +33,8 @@
 
 Hệ thống áp dụng kiến trúc truy xuất đa phương thức thế hệ mới, kết hợp tinh chỉnh tham số hiệu quả (PEFT - LoRA) và cơ chế kết hợp có cổng kiểm soát (Gated Combination) để dung hợp ngữ nghĩa ảnh-văn bản.
 
-![Model Architecture](C:\Users\ngoan\PycharmProjects\Khoa_Luan_Tot_Nghiep\Image\model_architecture.png)
+![model_architecture.png](image/model_architecture.png)
+
 
 ### 🧩 Các thành phần cốt lõi trong mạng (Core Components):
 
